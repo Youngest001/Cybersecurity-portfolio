@@ -60,3 +60,30 @@ I successfully configured an Extended ACL on a Cisco 2911 router.
 The configuration prevented PC3 (192.168.2.10) from accessing LAN A (192.168.1.0/24), while allowing PC4 and other permitted traffic to communicate with LAN A.
 
 This practical helped me understand how Extended Access Control Lists control network traffic using source and destination IP addresses.
+
+## ACL Configuration
+
+The Extended ACL (Access Control List) was configured on the Cisco 2911 router to prevent PC3 from accessing LAN A.
+
+```bash
+access-list 100 deny ip host 192.168.2.10 192.168.1.0 0.0.0.255
+access-list 100 permit ip any any
+```
+
+## Testing and Verification
+
+The ping test was performed from PC4 to PC1 (192.168.1.10).
+
+The ping was successful, confirming network connectivity for permitted traffic.
+
+## Screenshots
+
+### 1. ACL Configuration
+![ACL Configuration](screenshots/ACL_Configuration.png)
+
+### 2. Ping Test
+![Ping Test](screenshots/Ping_Test.png)
+
+## Conclusion
+
+This practical demonstrated how Extended ACLs can control network traffic by filtering packets based on source and destination IP addresses.
