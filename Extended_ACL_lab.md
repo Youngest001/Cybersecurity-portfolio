@@ -78,12 +78,4 @@ The ping was successful, confirming network connectivity for permitted traffic.
 
 ## Screenshots
 
-### 1. ACL Configuration
-![ACL Configuration](screenshots/ACL_Configuration.png)
 
-### 2. Ping Test
-![Ping Test](screenshots/Ping_Test.png)
-
-## Conclusion
-
-This practical demonstrated how Extended ACLs can control network traffic by filtering packets based on source and destination IP addresses.
